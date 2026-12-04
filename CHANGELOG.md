@@ -3,7 +3,7 @@
 이 프로젝트의 주요 변경 사항을 기록합니다. 형식은 [Keep a Changelog](https://keepachangelog.com/ko/1.1.0/)를
 따르며 [Semantic Versioning](https://semver.org/lang/ko/)을 사용합니다.
 
-## [Unreleased]
+## [1.11.0] - 2026-12-05
 
 ### Added
 - **창 스냅 4분할** `⌃⌥U` / `⌃⌥I` / `⌃⌥J` / `⌃⌥K` — 창을 좌상 · 우상 · 좌하 · 우하 1/4 로 놓습니다. 키보드의
